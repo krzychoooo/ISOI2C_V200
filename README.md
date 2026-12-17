@@ -1,4 +1,4 @@
-# ISOI2C
+# ISOI2C_V200
 I2C bus isolation module
 
 ## General information about the module.
